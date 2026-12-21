@@ -1,0 +1,29 @@
+{
+  "code_sha256": "d6e737f3700acba2442d7e73a5c1d13809f467e09f614a64bcb40a6456689844",
+  "input_sha256": {
+    "matrix": "ee31930aeb3efccb2d2ce894d1b1039ad8881173069125fddb72a803740add2a",
+    "metadata": "32cb65ddff41997f1daa21c79e39f4c1ad49c7a808718f2f02b6049397795ad6"
+  },
+  "mode": "cohort",
+  "numpy": "2.5.5",
+  "outputs_sha256": {
+    "coverage": "023d5647df5c59d47c6958f5a5e0d25aba14e332069a1520256676908cbbc6d0",
+    "gene_scale": "ca75fc612e667d28c688144b293e10fa0ae8b255a1cd8617d7c95a6279766798",
+    "movement": "2717c825810b2f3a330b75b06655ecb24ec12d30168a4c0b2594834f9078a2ad",
+    "movement_summary": "e2364af480b7450333c8fd32cf9013d2a9eab52e91ac9078e0845d7ff599c595",
+    "pairs": "bc6c13e2128ec8200ebc3db9bf4a9762f235663bfeb4c5962e5ae68653bd490e",
+    "scores": "a06584c7c3c18dd0ecc7562ce149e57aad52d275835d0038d3a111bd2df444e8"
+  },
+  "pandas": "3.1.2",
+  "parameters_sha256": {
+    "panels.tsv": "298e2c78b17dbff1067d8d5b0ec00e122d6af3a8ca750378458ffaed10c0828c",
+    "rank_background.tsv": "be37a519814dba9ef6d4c770a35e5561370eda857f496068c59b189977979725",
+    "rank_scale.tsv": "017285578d996523f6404bdb8999f9ad612040e9b85a331362e625e827a2ee33",
+    "reference.tsv": "420d3bff4aa67154d6d904285cf32608ef6770ad395ce3ef04f77bae2b52a55a",
+    "shared_background.tsv": "c2ef49e63ca2ea240ec423a009fa3191c1649687eeb683cd2e5c7613843a8974"
+  },
+  "python": "3.12.16",
+  "scale": "normalized",
+  "tool": "StromaRank",
+  "version": "1.0.0"
+}

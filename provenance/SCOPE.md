@@ -1,0 +1,8 @@
+# StromaRank measurement definitions
+
+The two panels are fixed. The tissue and cohort comparisons can be run separately. Their scoring scales differ. Checks against existing records assess implementation agreement. Synthetic data support reproducible software tests.
+
+1. Use Data 6b coefficients unchanged. Both panels must be measurable. Three equal terms are shared and 17 differ per panel. Each mode uses its own scoring scale.
+2. The cohort command uses one measurement per patient, standardized gene by gene over all measured patients before restricting ranks and survival pairs to eligible individuals. The scored matrix uses normalized expression on a comparable assay scale. Five-year all-cause survival uses untruncated years, strict time ordering, half credit for score ties and equal weight per comparable pair. Return a descriptive table that maps to Data 15b and movement summary that maps to Data 15g. Cohort outputs are descriptive.
+3. The tissue command requires physical epithelial and stromal measurements in complete pairs. Use shared-domain ranking as in Data 6i and 6j. Compute the median of the paired panel differences, retaining patient identity, direction and sign counts, to match Data 19b. Require both sets of 20 features and at least 90% of the 16,943-gene background with complete values. No imputation or substitution.
+4. Regression tests cover the integrity and active use of the frozen inputs, synthetic arithmetic, assay denominators, coverage and scale failures, duplicate identifiers, exact matching, missed follow-up, ties, raw five-year boundary, extra genes, paired direction and input-order invariance. The study analyses supply confidence intervals separately.

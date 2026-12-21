@@ -1,0 +1,3 @@
+panel	input_scale	assay_samples	scoring	features_observed	features_required	domain_observed	domain_size	matched_patients
+P	gene-counts	6	common_rank	20	20	16943	16943	3
+U	gene-counts	6	common_rank	20	20	16943	16943	3

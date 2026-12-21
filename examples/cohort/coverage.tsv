@@ -1,0 +1,3 @@
+panel	input_scale	assay_samples	scoring	features_observed	features_required	domain_observed	domain_size	matched_patients
+P	normalized	8	assay_gene_z	20	20	NA	NA	8
+U	normalized	8	assay_gene_z	20	20	NA	NA	8

@@ -1,0 +1,27 @@
+{
+  "code_sha256": "d6e737f3700acba2442d7e73a5c1d13809f467e09f614a64bcb40a6456689844",
+  "input_sha256": {
+    "matrix": "7d99597b6f5accfad8829f94162f40432b8c7eae6de36f4dc632cb8bff8ea673",
+    "metadata": "9ec94bf103d30db1f43a862b5a164758995e28c7fa56219dd8b1647b2f14b110"
+  },
+  "mode": "tissue",
+  "numpy": "2.5.5",
+  "outputs_sha256": {
+    "coverage": "497e850514664d08a852fe340401b3ac044b6f02a5968d5bac71a4dedf428f42",
+    "scores": "bedbb6c4b12c3cb5c3d89473c1469b634a5e1e7832f0a8b0ea77daeacfb9829a",
+    "tissue": "2cb807a4c6af9af0b0de0c5288038ea8f86dd21244ea0018649ac902e1f9e2ea",
+    "tissue_pairs": "3f8dddd3658e04c663cd653290582d17fe9f90549b5726b172b1809c47c8d881"
+  },
+  "pandas": "3.1.2",
+  "parameters_sha256": {
+    "panels.tsv": "298e2c78b17dbff1067d8d5b0ec00e122d6af3a8ca750378458ffaed10c0828c",
+    "rank_background.tsv": "be37a519814dba9ef6d4c770a35e5561370eda857f496068c59b189977979725",
+    "rank_scale.tsv": "017285578d996523f6404bdb8999f9ad612040e9b85a331362e625e827a2ee33",
+    "reference.tsv": "420d3bff4aa67154d6d904285cf32608ef6770ad395ce3ef04f77bae2b52a55a",
+    "shared_background.tsv": "c2ef49e63ca2ea240ec423a009fa3191c1649687eeb683cd2e5c7613843a8974"
+  },
+  "python": "3.12.16",
+  "scale": "gene-counts",
+  "tool": "StromaRank",
+  "version": "1.0.0"
+}
