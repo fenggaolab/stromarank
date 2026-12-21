@@ -4,15 +4,16 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "stromarank"
-version = "1.0.0"
+version = "1.0.1"
 description = "Compare fixed senescence-related panels in paired tissue or cohorts with follow-up"
-
-[project.urls]
-Homepage = "https://github.com/fenggaolab/stromarank"
-Repository = "https://github.com/fenggaolab/stromarank"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.23", "pandas>=1.5"]
+license = {file = "LICENSE"}
+
+[project.urls]
+Repository = "https://github.com/fenggaolab/stromarank"
+Archive = "https://doi.org/10.5281/zenodo.25492745"
 
 [project.scripts]
 stromarank = "stromarank.core:main"

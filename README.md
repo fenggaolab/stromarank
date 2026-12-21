@@ -9,9 +9,19 @@ StromaRank compares two senescence-related tumor expression panels, one develope
 
 You can run either comparison independently. Both use the supplied coefficients. The program checks coverage before scoring and does not select genes or refit panels.
 
+## Install and cite
+
+Download the [version 1.0.1 archive](https://doi.org/10.5281/zenodo.25492745) for the source, sample inputs and prebuilt wheel. Cite FengGao Lab contributors. StromaRank (version 1.0.1). Zenodo. [doi:10.5281/zenodo.25492745](https://doi.org/10.5281/zenodo.25492745). The code is available under the [Apache License 2.0](LICENSE).
+
+To install directly from the tagged [GitHub repository](https://github.com/fenggaolab/stromarank) with Python 3.10 or later, run
+
+```sh
+python -m pip install "https://github.com/fenggaolab/stromarank/archive/refs/tags/v1.0.1.zip"
+```
+
 ## Run the two examples
 
-Use Python 3.10 or later in a clean environment. From the directory containing this README, install from the local source and run the commands below. Both examples use synthetic data. Choose new output directories each time.
+Unpack the source archive and open the directory containing this README. In a clean environment, install from the local source and run the commands below. Skip the installation step if you already installed this version. Both examples use synthetic data. Choose new output directories each time.
 
 ```sh
 python -m pip install .
