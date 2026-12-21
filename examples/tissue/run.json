@@ -1,5 +1,5 @@
 {
-  "code_sha256": "d6e737f3700acba2442d7e73a5c1d13809f467e09f614a64bcb40a6456689844",
+  "code_sha256": "d617402051c36fd8125b2e6ae4ad9af11de9064fc7b88b4335fd2718c9f1267a",
   "input_sha256": {
     "matrix": "7d99597b6f5accfad8829f94162f40432b8c7eae6de36f4dc632cb8bff8ea673",
     "metadata": "9ec94bf103d30db1f43a862b5a164758995e28c7fa56219dd8b1647b2f14b110"
@@ -23,5 +23,5 @@
   "python": "3.12.16",
   "scale": "gene-counts",
   "tool": "StromaRank",
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
