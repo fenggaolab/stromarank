@@ -12,7 +12,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 ROOT = Path(__file__).resolve().parent
 HASHES = {
     "panels.tsv": "298e2c78b17dbff1067d8d5b0ec00e122d6af3a8ca750378458ffaed10c0828c",
