@@ -23,3 +23,8 @@ packages = ["stromarank"]
 
 [tool.setuptools.package-data]
 stromarank = ["frozen_parameters/*.tsv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+norecursedirs = [".*", "dist", "build", ".venv*"]
+addopts = "-q"
